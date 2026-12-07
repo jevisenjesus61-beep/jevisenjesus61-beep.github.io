@@ -2,433 +2,674 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta name="google-site-verification" content="xkyaD5x4926jtnBLIMA3FIZRi7bfUwoj_bK6rZBCxy4" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfolio académique et professionnel de Je vis en Jésus NDINEMOYO MU YESU, licencié en électromécanique à l'Université Notre-Dame du Kasayi.">
-<meta name="author" content="Je vis en Jésus NDINEMOYO MU YESU">
-<meta name="robots" content="index, follow">
-<title>Je vis en Jésus NDINEMOYO MU YESU | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-:root {
-  --navy: #10243a;
-  --blue: #176b87;
-  --gold: #e6b85c;
-  --ink: #263445;
-  --paper: #f5f7fa;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: var(--ink);
-  background: var(--paper);
-  line-height: 1.65;
-}
-header {
-  background: var(--navy);
-  color: white;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-.brand { font-weight: bold; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; }
-nav a {
-  color: #eaf1f7;
-  text-decoration: none;
-  font-size: .92rem;
-}
-nav a:hover { color: var(--gold); }
+  <meta name="google-site-verification" content="xkyaD5x4926jtnBLIMA3FIZRi7bfUwoj_bK6rZBCxy4" />
 
-.hero {
-  background: linear-gradient(125deg, #10243a, #176b87);
-  color: white;
-  padding: 65px 7%;
-  display: grid;
-  grid-template-columns: 1.3fr .8fr;
-  gap: 40px;
-  align-items: center;
-}
-.eyebrow {
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: .78rem;
-  font-weight: bold;
-}
-h1 {
-  font-size: clamp(2.1rem, 5vw, 4rem);
-  line-height: 1.12;
-  margin: 12px 0;
-}
-.hero p {
-  max-width: 680px;
-  color: #e4edf4;
-  font-size: 1.08rem;
-}
-.hero-photo {
-  width: 100%;
-  max-width: 330px;
-  justify-self: center;
-  aspect-ratio: 4/5;
-  object-fit: cover;
-  object-position: center 25%;
-  border: 5px solid #ffffff38;
-  border-radius: 20px;
-}
-.btn {
-  display: inline-block;
-  margin-top: 18px;
-  padding: 12px 20px;
-  background: var(--gold);
-  color: #17283a;
-  text-decoration: none;
-  border-radius: 7px;
-  font-weight: bold;
-}
-main {
-  max-width: 1100px;
-  margin: auto;
-  padding: 45px 7%;
-}
-section {
-  margin-bottom: 48px;
-  scroll-margin-top: 20px;
-}
-h2 {
-  color: var(--navy);
-  font-size: 1.8rem;
-  margin: 0 0 16px;
-}
-.intro { color: #657487; max-width: 850px; }
-.card {
-  background: white;
-  border: 1px solid #e4eaf0;
-  border-radius: 13px;
-  padding: 22px;
-  box-shadow: 0 5px 18px #1c35500a;
-}
-.card h3 { margin: 0 0 8px; color: var(--blue); }
-.meta { color: #657487; margin: 5px 0; }
-.tags { display: flex; flex-wrap: wrap; gap: 10px; }
-.tag {
-  background: #e8f1f5;
-  color: #164d64;
-  padding: 8px 12px;
-  border-radius: 20px;
-  font-size: .93rem;
-}
-.project { border-left: 4px solid var(--gold); }
+  <meta name="description" content="Portfolio professionnel de Je vis en Jésus NDINEMOYO MU YESU, ingénieur en électromécanique spécialisé en énergie solaire photovoltaïque et maintenance industrielle.">
 
-/* Galerie photos */
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-}
-.gallery-item {
-  background: white;
-  border-radius: 13px;
-  overflow: hidden;
-  box-shadow: 0 5px 18px #1c35500a;
-}
-.gallery-item img {
-  width: 100%;
-  height: 280px;
-  display: block;
-  object-fit: cover;
-  cursor: pointer;
-  transition: transform .3s;
-}
-.gallery-item img:hover { transform: scale(1.03); }
-.gallery-item p {
-  padding: 10px 15px;
-  margin: 0;
-  font-weight: bold;
-  color: var(--navy);
-}
+  <title>Je vis en Jésus NDINEMOYO MU YESU | Portfolio</title>
 
-/* Contact */
-.contact-jevis {
-  background: #102820;
-  color: white;
-  padding: 40px 20px;
-  text-align: center;
-  border-radius: 18px;
-  margin: 35px 0;
-}
-.contact-jevis h2 { color: #e5c477; }
-.contact-jevis p { color: #e5e5e5; }
-.contact-btn {
-  display: block;
-  max-width: 320px;
-  margin: 13px auto;
-  padding: 15px;
-  border-radius: 9px;
-  background: #e5c477;
-  color: #102820;
-  text-decoration: none;
-  font-weight: bold;
-  transition: .3s;
-}
-.contact-btn:hover {
-  background: white;
-  transform: translateY(-3px);
-}
-footer {
-  background: var(--navy);
-  color: #dce6ee;
-  text-align: center;
-  padding: 25px 7%;
-  font-size: .9rem;
-}
+  <style>
+    :root {
+      --navy: #071b35;
+      --blue: #123b67;
+      --gold: #d9ad55;
+      --light: #f4f7fb;
+      --white: #ffffff;
+      --text: #263447;
+    }
 
-/* Agrandissement des photos */
-.lightbox {
-  display: none;
-  position: fixed;
-  z-index: 1000;
-  inset: 0;
-  background: rgba(0,0,0,.92);
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
-.lightbox img {
-  max-width: 95%;
-  max-height: 90vh;
-  object-fit: contain;
-  border-radius: 8px;
-}
-.lightbox.active { display: flex; }
-.lightbox-close {
-  position: absolute;
-  top: 15px;
-  right: 25px;
-  color: white;
-  font-size: 40px;
-  cursor: pointer;
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-@media(max-width:720px) {
-  .hero {
-    grid-template-columns: 1fr;
-    text-align: center;
-    padding: 48px 7%;
-  }
-  .hero-photo { max-width: 245px; grid-row: 1; }
-  .hero p { margin: auto; }
-  header { justify-content: center; }
-  nav { justify-content: center; }
-  .gallery { grid-template-columns: 1fr; }
-  .gallery-item img { height: 250px; }
-}
-</style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #071b35, #164675);
+      color: white;
+      padding: 75px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 650px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      color: var(--gold);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero img {
+      width: 250px;
+      height: 300px;
+      object-fit: cover;
+      object-position: center;
+      border: 5px solid var(--gold);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .hero-button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .hero-button:hover {
+      background: white;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      color: var(--navy);
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 65px;
+      height: 4px;
+      background: var(--gold);
+      margin: 12px auto 0;
+      border-radius: 5px;
+    }
+
+    .content-box {
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    }
+
+    .content-box h3 {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .content-box p {
+      margin-bottom: 12px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .info-card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    }
+
+    .info-card h3 {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .skill {
+      background: var(--navy);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 25px;
+      border: 1px solid var(--gold);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.025);
+      box-shadow: 0 8px 22px rgba(0,0,0,0.2);
+    }
+
+    #lightbox {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      inset: 0;
+      background: rgba(0,0,0,0.94);
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+    }
+
+    #lightbox img {
+      max-width: 95%;
+      max-height: 90vh;
+      object-fit: contain;
+      border: 3px solid var(--gold);
+      border-radius: 8px;
+    }
+
+    #lightbox .close {
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      color: white;
+      font-size: 38px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    #contact {
+      background: #eaf0f7;
+    }
+
+    .contact-intro {
+      text-align: center;
+      max-width: 700px;
+      margin: -15px auto 30px;
+    }
+
+    .contact-grid {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .contact-card {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 12px;
+      text-align: center;
+      text-decoration: none;
+      color: var(--text);
+      box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+      border-bottom: 4px solid var(--gold);
+      transition: transform 0.3s, box-shadow 0.3s;
+      min-width: 0;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+    }
+
+    .contact-card svg {
+      width: 43px;
+      height: 43px;
+      margin-bottom: 10px;
+    }
+
+    .contact-card h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .contact-card p {
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 14px;
+    }
+
+    footer span {
+      color: var(--gold);
+    }
+
+    @media (max-width: 800px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 500px) {
+      section {
+        padding: 45px 5%;
+      }
+
+      .hero {
+        padding: 50px 5%;
+        text-align: center;
+      }
+
+      .hero img {
+        width: 210px;
+        height: 250px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .contact-card {
+        padding: 17px 8px;
+      }
+
+      .contact-card h3 {
+        font-size: 15px;
+      }
+
+      .contact-card p {
+        font-size: 11px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="brand">PORTFOLIO · NDINEMOYO MU YESU</div>
-  <nav>
-    <a href="#apropos">À propos</a>
-    <a href="#formation">Formation</a>
-    <a href="#competences">Compétences</a>
-    <a href="#memoire">Mémoire</a>
-    <a href="#stage">Stage</a>
-    <a href="#galerie">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <header>
+    <div class="logo">JE VIS EN JÉSUS</div>
 
-<div class="hero">
-  <div>
-    <div class="eyebrow">Portfolio académique et professionnel</div>
-    <h1>Je vis en Jésus<br>NDINEMOYO MU YESU</h1>
+    <nav>
+      <a href="#apropos">À propos</a>
+      <a href="#formation">Formation</a>
+      <a href="#competences">Compétences</a>
+      <a href="#memoire">Mémoire</a>
+      <a href="#stage">Stage</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Je vis en Jésus NDINEMOYO MU YESU</h1>
+
+        <p>
+          Ingénieur en électromécanique, passionné par les technologies,
+          l'énergie solaire photovoltaïque, les installations électriques
+          et la maintenance industrielle.
+        </p>
+
+        <a href="#apropos" class="hero-button">Découvrir mon parcours</a>
+      </div>
+
+      <img src="images/portrait-je-vis.png"
+           alt="Portrait de Je vis en Jésus NDINEMOYO MU YESU">
+    </div>
+
+    <section id="apropos">
+      <h2 class="section-title">À propos de moi</h2>
+
+      <div class="content-box">
+        <p>
+          Je suis <strong>Je vis en Jésus NDINEMOYO MU YESU</strong>,
+          diplômé en électromécanique à la Faculté polytechnique de
+          l'Université Notre-Dame du Kasayi (U.KA).
+        </p>
+
+        <p>
+          Je m'intéresse particulièrement aux domaines de l'énergie,
+          des installations électriques, de la maintenance industrielle
+          et des solutions technologiques adaptées aux besoins de la société.
+        </p>
+
+        <p>
+          Mon ambition est de mettre mes connaissances et mes compétences
+          au service du développement, de l'innovation et de la résolution
+          des problèmes techniques.
+        </p>
+      </div>
+    </section>
+
+    <section id="formation">
+      <h2 class="section-title">Parcours académique</h2>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Formation universitaire</h3>
+          <p><strong>Diplôme :</strong> Licence en électromécanique · Bac+4</p>
+          <p><strong>Institution :</strong> Université Notre-Dame du Kasayi (U.KA)</p>
+          <p><strong>Faculté :</strong> Faculté polytechnique</p>
+          <p><strong>Département :</strong> Électromécanique</p>
+          <p><strong>Obtention :</strong> Décembre 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences">
+      <h2 class="section-title">Mes compétences</h2>
+
+      <div class="skills">
+        <div class="skill">Installations électriques</div>
+        <div class="skill">Énergie solaire photovoltaïque</div>
+        <div class="skill">Maintenance industrielle</div>
+        <div class="skill">Machines électriques</div>
+        <div class="skill">Informatique</div>
+        <div class="skill">Dessin technique</div>
+        <div class="skill">Programmation</div>
+      </div>
+    </section>
+
+    <section id="memoire">
+      <h2 class="section-title">Mémoire de fin de cycle</h2>
+
+      <div class="content-box">
+        <h3>Thème de recherche</h3>
+
+        <p>
+          <strong>
+            Conception d'une centrale électrique photovoltaïque pour une
+            ferme agro-industrielle en milieu rural : cas de la ferme de KATENDE.
+          </strong>
+        </p>
+
+        <p>
+          Ce travail porte sur l'étude d'une solution énergétique solaire
+          photovoltaïque destinée à répondre aux besoins en énergie électrique
+          d'une ferme agro-industrielle en milieu rural.
+        </p>
+
+        <p>
+          L'objectif est de proposer une solution autonome et renouvelable
+          permettant d'améliorer l'alimentation électrique de la ferme.
+        </p>
+      </div>
+    </section>
+
+    <section id="stage">
+      <h2 class="section-title">Expérience professionnelle</h2>
+
+      <div class="content-box">
+        <h3>Stage professionnel</h3>
+
+        <p><strong>Institution :</strong> Département de Distribution de Kinshasa (DDK)</p>
+
+        <p><strong>Période :</strong> Août – Septembre 2026</p>
+
+        <p><strong>Domaines abordés :</strong></p>
+
+        <ul style="padding-left: 25px;">
+          <li>Installations électriques</li>
+          <li>Maintenance des équipements</li>
+          <li>Distribution de l'énergie électrique</li>
+          <li>Contrôle des équipements électriques</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="galerie">
+      <h2 class="section-title">Ma galerie photos</h2>
+
+      <p style="text-align:center; margin-bottom:30px;">
+        Quelques souvenirs de mon parcours académique, de mes travaux
+        et de ma soutenance.
+      </p>
+
+      <div class="gallery">
+        <img src="images/jury-et-travail.jpg"
+             alt="Jury et travail" onclick="openPhoto(this.src)">
+
+        <img src="images/portrait-diplome-1.jpg"
+             alt="Portrait avec diplôme" onclick="openPhoto(this.src)">
+
+        <img src="images/portrait-diplome-2.jpg"
+             alt="Photo avec diplôme" onclick="openPhoto(this.src)">
+
+        <img src="images/remise-document.jpg"
+             alt="Remise de document" onclick="openPhoto(this.src)">
+
+        <img src="images/photo-groupe.jpg"
+             alt="Photo de groupe" onclick="openPhoto(this.src)">
+
+        <img src="images/soutenance-pupitre-1.webp"
+             alt="Soutenance au pupitre" onclick="openPhoto(this.src)">
+
+        <img src="images/soutenance-pupitre-2.webp"
+             alt="Présentation de soutenance" onclick="openPhoto(this.src)">
+
+        <img src="images/projet-photovoltaique.webp"
+             alt="Projet photovoltaïque" onclick="openPhoto(this.src)">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Restons en contact</h2>
+
+      <p class="contact-intro">
+        Vous souhaitez me contacter, échanger sur un projet ou
+        collaborer avec moi ? Retrouvez-moi sur les plateformes suivantes.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- WhatsApp -->
+        <a class="contact-card"
+           href="https://wa.me/243970956509"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <svg viewBox="0 0 48 48" aria-label="Logo WhatsApp">
+            <path fill="#25D366"
+              d="M24 3a20 20 0 0 0-17.3 30L4 44l11.4-2.9A20 20 0 1 0 24 3z"/>
+            <path fill="#fff"
+              d="M34.8 28.8c-.6-.3-3.4-1.7-3.9-1.9-.5-.2-.9-.3-1.2.3-.4.6-1.4 1.9-1.7 2.2-.3.4-.6.4-1.2.1-.6-.3-2.4-.9-4.5-2.8-1.7-1.5-2.8-3.4-3.1-4-.3-.6 0-.9.2-1.1.3-.3.6-.7.9-1 .3-.3.4-.6.6-.9.2-.4.1-.7 0-1-.2-.3-1.2-3-1.7-4.1-.4-1.1-.9-.9-1.2-.9h-1c-.4 0-1 .1-1.5.7-.5.6-2 2-2 4.8s2 5.6 2.3 6c.3.4 4 6.1 9.6 8.3 1.3.6 2.4.9 3.2 1.1 1.3.4 2.5.3 3.4.2 1.1-.2 3.4-1.4 3.9-2.7.5-1.3.5-2.4.4-2.7-.2-.2-.6-.4-1.2-.7z"/>
+          </svg>
+
+          <h3>WhatsApp</h3>
+          <p>+243 970 956 509</p>
+        </a>
+
+        <!-- Facebook -->
+        <a class="contact-card"
+           href="https://www.facebook.com/profile.php?id=61592146840371"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <svg viewBox="0 0 48 48" aria-label="Logo Facebook">
+            <circle cx="24" cy="24" r="22" fill="#1877F2"/>
+            <path fill="#fff"
+              d="M27 41V25h5l.8-6H27v-3.8c0-1.7.6-2.8 2.9-2.8H33V7.9c-.5-.1-2.3-.2-4.4-.2-4.4 0-7.4 2.7-7.4 7.6V19h-5v6h5v16z"/>
+          </svg>
+
+          <h3>Facebook</h3>
+          <p>Mon profil Facebook</p>
+        </a>
+
+        <!-- Instagram -->
+        <a class="contact-card"
+           href="https://www.instagram.com/jevis404?dmpr=aHZ5bWJ4ZXo3OWVt"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <svg viewBox="0 0 48 48" aria-label="Logo Instagram">
+            <defs>
+              <linearGradient id="instagramGradient"
+                x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffb13d"/>
+                <stop offset="50%" stop-color="#e1306c"/>
+                <stop offset="100%" stop-color="#833ab4"/>
+              </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="42" height="42" rx="12"
+              fill="url(#instagramGradient)"/>
+            <rect x="11" y="11" width="26" height="26" rx="8"
+              fill="none" stroke="#fff" stroke-width="3"/>
+            <circle cx="24" cy="24" r="6"
+              fill="none" stroke="#fff" stroke-width="3"/>
+            <circle cx="33" cy="15" r="2" fill="#fff"/>
+          </svg>
+
+          <h3>Instagram</h3>
+          <p>@jevis404</p>
+        </a>
+
+        <!-- Gmail -->
+        <a class="contact-card"
+           href="mailto:jevisenjesus61@gmail.com">
+
+          <svg viewBox="0 0 48 48" aria-label="Logo Gmail">
+            <path fill="#4285F4"
+              d="M5 13v23h7V20z"/>
+            <path fill="#34A853"
+              d="M36 20v16h7V13z"/>
+            <path fill="#EA4335"
+              d="M5 13l3-2 16 12 16-12 3 2v7L24 32 5 20z"/>
+            <path fill="#C5221F"
+              d="M5 13l7 5v-5l-4-3z"/>
+            <path fill="#FBBC04"
+              d="M43 13l-7 5v-5l4-3z"/>
+          </svg>
+
+          <h3>Gmail</h3>
+          <p>jevisenjesus61@gmail.com</p>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="lightbox" onclick="closePhoto()">
+    <button class="close" aria-label="Fermer"
+      onclick="closePhoto()">&times;</button>
+    <img id="lightbox-image" src="" alt="Photo agrandie">
+  </div>
+
+  <footer>
     <p>
-      Licencié en électromécanique, formé à la Faculté polytechnique
-      de l’Université Notre-Dame du Kasayi. Intéressé par les
-      installations électriques, l’énergie solaire photovoltaïque,
-      la maintenance industrielle et les systèmes électromécaniques.
+      © 2026 <span>Je vis en Jésus NDINEMOYO MU YESU</span>.
+      Tous droits réservés.
     </p>
-    <a class="btn" href="#formation">Découvrir mon parcours</a>
-  </div>
-  <img class="hero-photo"
-       src="images/portrait-je-vis.png"
-       alt="Portrait de Je vis en Jésus NDINEMOYO MU YESU">
-</div>
+    <p>Portfolio professionnel</p>
+  </footer>
 
-<main>
+  <script>
+    function openPhoto(src) {
+      const lightbox = document.getElementById("lightbox");
+      const image = document.getElementById("lightbox-image");
 
-<section id="apropos">
-  <h2>À propos</h2>
-  <p class="intro">
-    Je vis en Jésus NDINEMOYO MU YESU est diplômé en électromécanique.
-    Ce portfolio présente son parcours universitaire, ses compétences
-    techniques, son travail de fin de cycle et son expérience de stage
-    professionnel.
-  </p>
-</section>
+      image.src = src;
+      lightbox.style.display = "flex";
+    }
 
-<section id="formation">
-  <h2>Parcours académique</h2>
-  <div class="card">
-    <h3>Licence en électromécanique · Bac+4</h3>
-    <p class="meta"><b>Université :</b> Université Notre-Dame du Kasayi (U.KA)</p>
-    <p class="meta"><b>Faculté :</b> Faculté polytechnique</p>
-    <p class="meta"><b>Département :</b> Électromécanique</p>
-    <p class="meta"><b>Obtention :</b> Décembre 2026</p>
-  </div>
-</section>
+    function closePhoto() {
+      document.getElementById("lightbox").style.display = "none";
+    }
 
-<section id="competences">
-  <h2>Compétences</h2>
-  <p class="intro">Domaines techniques et outils que je connais :</p>
-  <div class="tags">
-    <span class="tag">Installations électriques</span>
-    <span class="tag">Énergie solaire photovoltaïque</span>
-    <span class="tag">Maintenance industrielle</span>
-    <span class="tag">Machines électriques</span>
-    <span class="tag">Informatique</span>
-    <span class="tag">Dessin technique</span>
-    <span class="tag">Programmation</span>
-  </div>
-</section>
-
-<section id="memoire">
-  <h2>Mémoire de fin de cycle</h2>
-  <div class="card project">
-    <h3>
-      Conception d'une centrale électrique photovoltaïque pour une
-      ferme agro-industrielle en milieu rural : cas de la ferme de KATENDE.
-    </h3>
-    <p>
-      Travail de fin de cycle réalisé dans le cadre de la formation
-      en électromécanique à l’Université Notre-Dame du Kasayi.
-    </p>
-  </div>
-</section>
-
-<section id="stage">
-  <h2>Expérience professionnelle</h2>
-  <div class="card">
-    <h3>Stage professionnel — Département de Distribution de Kinshasa (DDK)</h3>
-    <p class="meta"><b>Période :</b> Août – Septembre 2026</p>
-    <p><b>Activités réalisées :</b></p>
-    <ul>
-      <li>Installations électriques</li>
-      <li>Maintenance</li>
-      <li>Distribution de l'énergie électrique</li>
-      <li>Contrôle des équipements</li>
-    </ul>
-  </div>
-</section>
-
-<section id="galerie">
-  <h2>Galerie photos</h2>
-  <p class="intro">
-    Quelques images de mon parcours académique, de mes activités
-    et de mon travail de fin de cycle.
-  </p>
-
-  <div class="gallery">
-    <div class="gallery-item">
-      <img src="images/jury-et-travail.jpg" alt="Jury et travail académique" onclick="openPhoto(this.src)">
-      <p>Jury et travail académique</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/portrait-diplome-1.jpg" alt="Portrait de diplômé" onclick="openPhoto(this.src)">
-      <p>Portrait de diplômé</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/portrait-diplome-2.jpg" alt="Souvenir de diplomation" onclick="openPhoto(this.src)">
-      <p>Souvenir de diplomation</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/remise-document.jpg" alt="Remise de document" onclick="openPhoto(this.src)">
-      <p>Remise de document</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/photo-groupe.jpg" alt="Photo de groupe" onclick="openPhoto(this.src)">
-      <p>Photo de groupe</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/soutenance-pupitre-1.webp" alt="Présentation à la soutenance" onclick="openPhoto(this.src)">
-      <p>Présentation à la soutenance</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/soutenance-pupitre-2.webp" alt="Soutenance de mémoire" onclick="openPhoto(this.src)">
-      <p>Soutenance de mémoire</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/projet-photovoltaique.webp" alt="Projet photovoltaïque" onclick="openPhoto(this.src)">
-      <p>Projet photovoltaïque</p>
-    </div>
-  </div>
-</section>
-
-<section class="contact-jevis" id="contact">
-  <h2>Restons en contact</h2>
-  <p>
-    Merci de visiter mon espace personnel.
-    Je serais ravi d'échanger avec vous.
-  </p>
-
-  <a class="contact-btn" href="https://wa.me/243970956509" target="_blank" rel="noopener">
-    WhatsApp – M'écrire
-  </a>
-
-  <a class="contact-btn" href="https://www.instagram.com/jevis404?dmpr=aHZ5bWJ4ZXo3OWVt" target="_blank" rel="noopener">
-    Instagram – Me suivre
-  </a>
-
-  <a class="contact-btn" href="https://www.facebook.com/profile.php?id=61592146840371" target="_blank" rel="noopener">
-    Facebook – Me retrouver
-  </a>
-
-  <a class="contact-btn" href="mailto:jevisenjesus61@gmail.com">
-    Gmail – M'envoyer un e-mail
-  </a>
-
-  <p>Je vis en Jésus – NDINEMOYO MU YESU</p>
-</section>
-
-</main>
-
-<footer>
-  © 2026 Je vis en Jésus NDINEMOYO MU YESU · Portfolio personnel
-</footer>
-
-<div class="lightbox" id="lightbox" onclick="closePhoto()">
-  <span class="lightbox-close">&times;</span>
-  <img id="lightbox-image" src="" alt="Photo agrandie">
-</div>
-
-<script>
-function openPhoto(src) {
-  document.getElementById("lightbox-image").src = src;
-  document.getElementById("lightbox").classList.add("active");
-}
-function closePhoto() {
-  document.getElementById("lightbox").classList.remove("active");
-}
-document.addEventListener("keydown", function(event) {
-  if (event.key === "Escape") closePhoto();
-});
-</script>
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        closePhoto();
+      }
+    });
+  </script>
 
 </body>
 </html>
