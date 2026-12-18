@@ -1,0 +1,50 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://jevisenjesus61-beep.github.io/</loc>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/jury-et-travail.jpg</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Jury et travail</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/portrait-diplome-1.jpg</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Diplôme 1</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/portrait-diplome-2.jpg</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Diplôme 2</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/remise-document.jpg</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Remise de document</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/photo-groupe.jpg</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Photo de groupe</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/soutenance-pupitre-1.webp</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Soutenance 1</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/soutenance-pupitre-2.webp</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Soutenance 2</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://jevisenjesus61-beep.github.io/images/projet-photovoltaique.webp</image:loc>
+      <image:title>Je vis en Jésus NDINEMOYO MU YESU - Projet photovoltaïque</image:title>
+    </image:image>
+
+  </url>
+</urlset>
