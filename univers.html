@@ -5,25 +5,40 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081426">
-<title>Mon univers | Je vis en Jésus - NDINEMOYO MU YESU</title>
-<meta name="description" content="Explorez l'univers de Je vis en Jésus : portfolio académique, génie électromécanique, projets et futures réalisations.">
+<title>Mon univers | JE VIS EN JÉSUS - NDINEMOYO MU YESU</title>
+<meta name="description" content="Découvrez l'univers de JE VIS EN JÉSUS, ingénieur en génie électromécanique : parcours académique, conceptions 3D et projets SolidWorks 2023.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://jevisenjesus61-beep.github.io/univers.html">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:linear-gradient(145deg,#07111f,#101d32,#080f1b);color:white;font-family:'DM Sans',sans-serif;min-height:100vh;padding:30px 18px}
-.container{max-width:900px;margin:auto}
+body{
+ background:linear-gradient(145deg,#07111f,#101d32,#080f1b);
+ color:white;font-family:'DM Sans',sans-serif;
+ min-height:100vh;padding:30px 18px;
+}
+.container{max-width:1000px;margin:auto}
 .top{text-align:center;margin:20px 0 45px}
-.top a{color:#d8b66d;text-decoration:none;font-size:13px}
-.photo{width:95px;height:95px;border-radius:50%;object-fit:cover;border:3px solid #d8b66d;margin-bottom:20px}
+.top a,.back a{color:#d8b66d;text-decoration:none;font-size:13px}
+.photo{
+ width:95px;height:95px;border-radius:50%;
+ object-fit:cover;border:3px solid #d8b66d;margin-bottom:20px
+}
 h1{font-family:'Playfair Display',serif;font-size:clamp(32px,7vw,45px);margin:12px 0}
 .name{color:#e4c47e;letter-spacing:2px;font-size:13px}
 .subtitle{color:#b7c3d2;margin-top:15px;line-height:1.7;font-size:14px}
-.label{color:#e5c47d;font-size:11px;letter-spacing:3px;text-transform:uppercase;margin:35px 0 16px}
+.label{
+ color:#e5c47d;font-size:11px;letter-spacing:3px;
+ text-transform:uppercase;margin:35px 0 16px
+}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:17px}
-.card{display:block;text-decoration:none;color:white;padding:25px;border:1px solid #ffffff20;border-radius:17px;background:linear-gradient(140deg,#ffffff12,#ffffff04);transition:.25s}
+.card{
+ display:block;text-decoration:none;color:white;padding:25px;
+ border:1px solid #ffffff20;border-radius:17px;
+ background:linear-gradient(140deg,#ffffff12,#ffffff04);
+ transition:.25s
+}
 .card:hover{transform:translateY(-4px);border-color:#d8b66d;box-shadow:0 12px 30px #0003}
 .card .symbol{font-size:28px;margin-bottom:17px}
 .card h2{font-family:'Playfair Display',serif;font-size:21px;margin-bottom:10px}
@@ -32,15 +47,72 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(32px,7vw,45px);margin:12
 .featured{border-color:#c69b4c;background:linear-gradient(140deg,#c69b4c20,#ffffff05)}
 .future{opacity:.8}
 .future .more{color:#9caabe}
-.back{text-align:center;margin-top:38px}
-.back a{color:#e5c47d;text-decoration:none;font-size:13px}
 
-.social-title{color:#e5c47d;font-size:11px;letter-spacing:3px;text-transform:uppercase;margin:42px 0 17px;text-align:center}
+/* Nouvelle rubrique SolidWorks */
+.solidworks{
+ margin-top:55px;padding:30px;
+ border:1px solid #c69b4c66;border-radius:20px;
+ background:linear-gradient(145deg,#152b43,#0c1727);
+}
+.sw-label{color:#e5c47d;font-size:11px;letter-spacing:3px;text-transform:uppercase}
+.solidworks h2{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(25px,5vw,34px);margin:12px 0;color:white
+}
+.sw-intro{color:#b7c3d2;font-size:14px;line-height:1.8;max-width:750px}
+.sw-version{
+ display:inline-block;margin-top:17px;padding:7px 13px;
+ border-radius:30px;background:#d8b66d20;
+ color:#e5c47d;font-size:12px;border:1px solid #d8b66d55
+}
+.sw-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:15px;margin-top:27px
+}
+.sw-item{
+ padding:20px;border-radius:14px;
+ background:#ffffff09;border:1px solid #ffffff18;
+}
+.sw-visual{
+ height:115px;display:flex;align-items:center;
+ justify-content:center;margin-bottom:15px;
+ background:radial-gradient(circle,#25415b,#101d30);
+ border-radius:10px;overflow:hidden
+}
+.sw-visual svg{width:100px;height:100px}
+.sw-item h3{font-size:15px;color:#e5c47d;margin-bottom:8px}
+.sw-item p{font-size:12px;color:#b7c3d2;line-height:1.7}
+.sw-note{
+ margin-top:24px;padding:17px;border-left:3px solid #d8b66d;
+ background:#ffffff08;border-radius:5px;
+ color:#c5d0dd;font-size:13px;line-height:1.8
+}
+.sw-note strong{color:#e5c47d}
+.back{text-align:center;margin-top:38px}
+.social-title{
+ color:#e5c47d;font-size:11px;letter-spacing:3px;
+ text-transform:uppercase;margin:42px 0 17px;text-align:center
+}
 .social{display:flex;justify-content:center;align-items:center;gap:22px}
-.social a{width:45px;height:45px;display:flex;align-items:center;justify-content:center;border:1px solid #d8b66d55;border-radius:50%;color:#e6c77e;transition:.25s}
+.social a{
+ width:45px;height:45px;display:flex;align-items:center;
+ justify-content:center;border:1px solid #d8b66d55;
+ border-radius:50%;color:#e6c77e;transition:.25s
+}
 .social a:hover{background:#d8b66d;color:#101827;transform:translateY(-4px)}
-.social svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-footer{text-align:center;color:#8997aa;font-size:11px;letter-spacing:1px;margin-top:27px;line-height:2}
+.social svg{
+ width:20px;height:20px;fill:none;stroke:currentColor;
+ stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round
+}
+footer{
+ text-align:center;color:#8997aa;font-size:11px;
+ letter-spacing:1px;margin-top:27px;line-height:2
+}
+@media(max-width:600px){
+ body{padding:20px 14px}
+ .solidworks{padding:21px}
+ .social{gap:15px}
+}
 </style>
 </head>
 
@@ -49,7 +121,7 @@ footer{text-align:center;color:#8997aa;font-size:11px;letter-spacing:1px;margin-
 
 <header class="top">
 <a href="index.html">← Retour à l'accueil</a><br><br>
-<img class="photo" src="images/portrait-je-vis.png" alt="Je vis en Jésus">
+<img class="photo" src="images/portrait-je-vis.png" alt="JE VIS EN JÉSUS">
 <h1>Mon univers</h1>
 <div class="name">JE VIS EN JÉSUS · NDINEMOYO MU YESU</div>
 <p class="subtitle">
@@ -65,16 +137,16 @@ et aux différentes étapes de mon évolution.
 <a class="card featured" href="portfolio.html">
 <div class="symbol">✦</div>
 <h2>Mon portfolio académique</h2>
-<p>Mon parcours universitaire, mes compétences, mon mémoire, mon stage, mes réalisations et mes photos.</p>
+<p>Mon parcours universitaire, mes compétences, mon mémoire, mon stage et mes photos.</p>
 <span class="more">Découvrir mon portfolio →</span>
 </a>
 
-<div class="card future">
+<a class="card featured" href="#solidworks">
 <div class="symbol">⚙</div>
-<h2>Mes projets professionnels</h2>
-<p>Un espace pour présenter mes futurs projets en ingénierie, électromécanique et énergie.</p>
-<span class="more">Rubrique à développer</span>
-</div>
+<h2>Mes conceptions 3D</h2>
+<p>Modélisation mécanique, assemblages, dessins techniques et conceptions réalisées avec SolidWorks 2023.</p>
+<span class="more">Découvrir cet espace ↓</span>
+</a>
 
 <div class="card future">
 <div class="symbol">💡</div>
@@ -95,6 +167,83 @@ et aux différentes étapes de mon évolution.
 <h2>Collaborations et services</h2>
 <p>Un espace destiné aux échanges, aux partenariats et aux opportunités professionnelles.</p>
 <span class="more">Rubrique à développer</span>
+</div>
+
+</section>
+
+<!-- RUBRIQUE SOLIDWORKS -->
+<section class="solidworks" id="solidworks">
+
+<div class="sw-label">Ingénierie · Conception assistée par ordinateur</div>
+<h2>Mes conceptions et réalisations 3D</h2>
+
+<p class="sw-intro">
+Un espace consacré à mes travaux de conception mécanique et de modélisation 3D.
+À travers SolidWorks 2023, je développe des modèles, des pièces mécaniques,
+des assemblages et des solutions techniques dans le domaine du génie électromécanique.
+</p>
+
+<div class="sw-version">Logiciel principal : SolidWorks 2023</div>
+
+<div class="sw-grid">
+
+<div class="sw-item">
+<div class="sw-visual">
+<svg viewBox="0 0 120 120" fill="none" stroke="#e5c47d" stroke-width="2">
+<path d="M25 42 60 22 95 42 60 63Z"/>
+<path d="M25 42v39l35 20V63M95 42v39L60 101"/>
+<path d="M60 22v41"/>
+<path d="m25 42 35 20 35-20"/>
+</svg>
+</div>
+<h3>Pièces mécaniques</h3>
+<p>Modélisation de pièces, formes géométriques et composants mécaniques en trois dimensions.</p>
+</div>
+
+<div class="sw-item">
+<div class="sw-visual">
+<svg viewBox="0 0 120 120" fill="none" stroke="#e5c47d" stroke-width="2">
+<circle cx="60" cy="60" r="31"/>
+<circle cx="60" cy="60" r="10"/>
+<path d="M60 19v13M60 88v13M19 60h13M88 60h13M31 31l9 9M80 80l9 9M89 31l-9 9M40 80l-9 9"/>
+<path d="M60 29v21M60 70v21M29 60h21M70 60h21"/>
+</svg>
+</div>
+<h3>Assemblages</h3>
+<p>Association de plusieurs composants pour concevoir des mécanismes et des systèmes complets.</p>
+</div>
+
+<div class="sw-item">
+<div class="sw-visual">
+<svg viewBox="0 0 120 120" fill="none" stroke="#e5c47d" stroke-width="2">
+<path d="M25 28h70v64H25z"/>
+<path d="M38 42h44M38 52h44M38 62h30M38 76h44"/>
+<path d="M18 20h84M18 100h84"/>
+<path d="M18 16v8M102 16v8M18 96v8M102 96v8"/>
+</svg>
+</div>
+<h3>Dessins techniques</h3>
+<p>Plans, vues, cotations et documentation technique des conceptions réalisées.</p>
+</div>
+
+<div class="sw-item">
+<div class="sw-visual">
+<svg viewBox="0 0 120 120" fill="none" stroke="#e5c47d" stroke-width="2">
+<path d="M60 18 91 36v39L60 93 29 75V36Z"/>
+<path d="M60 18v38M29 36l31 20 31-20M60 56v37"/>
+<path d="M44 27 75 45M44 66l31 18"/>
+</svg>
+</div>
+<h3>Projets et innovations</h3>
+<p>Présentation de nouvelles idées, de prototypes numériques et de solutions techniques.</p>
+</div>
+
+</div>
+
+<div class="sw-note">
+<strong>État de la rubrique :</strong> espace de présentation en préparation.
+Les visuels ci-dessus sont des illustrations techniques. Les véritables conceptions
+seront ajoutées progressivement au fur et à mesure de leur réalisation.
 </div>
 
 </section>
